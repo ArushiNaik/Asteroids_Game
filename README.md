@@ -1,63 +1,39 @@
-🚀 Asteroids Game (Unity)
+# Asteroid Survival 🚀
 
-A modern recreation of the classic Asteroids arcade game built in Unity.
+**Unity 6000.3.10f1 · C#**
 
-🎮 Overview
+Rotate, thrust and survive a field of incoming asteroids. A Unity 2D arcade project exploring physics-based movement and a score-and-life gameplay loop.
 
-This project features a fully playable 2D space shooter where the player controls a spaceship navigating an asteroid field. The objective is simple: survive, destroy asteroids, and earn points.
+[Portfolio](https://github.com/ArushiNaik) · [Browse source](https://github.com/ArushiNaik/Asteroids_Game)
 
-The game includes responsive controls, projectile shooting, collision detection, explosion effects, score tracking, and a life system.
+## What to explore
 
-🕹 Features
+- Physics-based ship movement and screen wrapping.
+- Projectile shooting and asteroid spawning.
+- Collision handling and explosion effects.
+- Score, lives and respawn invincibility.
 
-Player-controlled spaceship with rotation and thrust
+## A guide to the code
 
-Bullet shooting system using a FirePoint
+- `Assets/ShipController.cs` — movement, shooting and collisions
+- `Assets/Asteroid.cs` — asteroid behavior
+- `Assets/GameManager.cs` — game state
+- `Assets/Bullet.cs` — projectiles
 
-Asteroid spawning system
+## Run locally
 
-Collision detection
+Clone the repository and add its root in Unity Hub. Install **Unity 6000.3.10f1**, matching `ProjectSettings/ProjectVersion.txt`, then let packages and assets import.
 
-Explosion effects
+Open `Assets/Scenes/SampleScene.unity` and press Play. Keep the checked-in package configuration when opening the project rather than upgrading the editor automatically.
 
-Score tracking
+### Controls
 
-5-life system
+Horizontal input rotates the ship; **Up Arrow** applies thrust; **Space** fires. See `Assets/ShipController.cs` for the implementation.
 
-“Game Over” screen display
+## Project notes
 
-UI Canvas for score and lives
+This README describes the checked-in game project. Editor import and gameplay were not retested during the documentation update. Third-party assets, packages and sample content retain their original attribution and licensing; inclusion does not imply original authorship of every asset.
 
-🛠 Built With
+## Context
 
-Unity (2D)
-
-C#
-
-Unity UI System
-
-📂 Project Structure
-
-Key folders included in this repository:
-
-Assets/
-Packages/
-ProjectSettings/
-
-Excluded from version control:
-
-Library/
-Temp/
-Logs/
-.vs/
-▶ How to Run
-
-Clone the repository:
-
-git clone https://github.com/ArushiNaik/Asteroids_Game.git
-
-Open the project in Unity Hub.
-
-Open the main scene.
-
-Press Play.
+A project in [Arushi Naik’s portfolio](https://github.com/ArushiNaik).
